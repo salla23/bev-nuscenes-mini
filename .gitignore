@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+data/
+*.pth
+*.onnx
+checkpoints/
+__pycache__/
+*.pyc
