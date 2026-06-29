@@ -1,8 +1,16 @@
-.DS_Store
-Thumbs.db
-data/
-*.pth
-*.onnx
-checkpoints/
-__pycache__/
-*.pyc
+# Private study scaffolds — never publish
+*_reference.py
+*_reference.launch.py
+LEARNING.md
+EXTENSIONS.md
+tests/test_aggregate.py
+tests/test_allocate.py
+tests/test_temporal_ekf.py
+tests/test_homography.py
+tests/test_track.py
+PROMPTS.md
+figures/*.png
+outputs/
+_ref/
+.pytest_cache/
+*.egg-info/

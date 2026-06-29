@@ -1,0 +1,11 @@
+numpy>=1.19,<2
+scipy>=1.5
+matplotlib>=3.3
+Pillow>=8.0
+opencv-python-headless>=4.5
+pytest>=6.0
+
+# Full stack (Python >=3.8 recommended):
+# torch>=2.0
+# nuscenes-devkit>=1.1.10
+# pyquaternion>=0.9.9
